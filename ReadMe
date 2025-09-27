@@ -1,0 +1,96 @@
+🔑 Key Generator App
+
+Une application React Native avec Expo qui permet de :
+
+Générer une clé d’activation aléatoire
+
+Copier la clé dans le presse-papiers
+
+Vérifier si une clé est valide ou non
+
+📦 Installation
+1. Cloner le projet
+git clone https://github.com/Limbi32/key-generator-app.git
+cd key-generator-app
+
+2. Installer les dépendances
+npm install
+
+
+ou avec Yarn :
+
+yarn install
+
+3. Lancer le projet
+npx expo start
+
+
+Puis scanner le QR code avec Expo Go sur ton téléphone.
+
+📱 Fonctionnalités
+🔹 Génération de clé
+
+Appuie sur "Générer une clé" pour créer une clé aléatoire.
+
+Exemple : ABCD-1234-EFGH
+
+La clé peut être copiée avec "📋 Copier la clé".
+
+🔹 Vérification de clé
+
+Dans l’écran Vérifier une clé, entre une clé.
+
+Si la clé est valide → ✅ "Clé valide".
+
+Sinon → ❌ "Clé invalide".
+
+🛠️ Génération APK / AAB
+1. Générer un .aab (Android App Bundle)
+eas build -p android --profile production
+
+
+👉 Résultat : un fichier .aab
+
+2. Convertir .aab en .apk universel
+
+Télécharge BundleTool
+ et exécute :
+
+java -jar bundletool-all-1.18.1.jar build-apks \
+  --bundle=application-release.aab \
+  --output=mon-appli.apks \
+  --mode=universal \
+  --ks=my-release-key.jks \
+  --ks-key-alias=my-key-alias \
+  --ks-pass=pass:TON_MOT_DE_PASSE \
+  --key-pass=pass:TON_MOT_DE_PASSE
+
+
+Puis extraire l’APK :
+
+java -jar bundletool-all-1.18.1.jar extract-apks \
+  --apks=mon-appli.apks \
+  --output-dir=output-apks
+
+
+👉 Résultat : output-apks/universal.apk
+
+📖 Utilisation
+
+Ouvrir l’application.
+
+Écran Génération :
+
+Génère une clé d’activation.
+
+Copie-la dans le presse-papiers.
+
+Écran Vérification :
+
+Entre une clé pour vérifier si elle est valide.
+
+Retourne à l’écran principal avec le bouton Retour.
+
+👨‍💻 Auteur
+
+Développé par Limbiarisaona François d'Assise
