@@ -17,10 +17,6 @@ cd key-generator-app
 npm install
 
 
-ou avec Yarn :
-
-yarn install
-
 3. Lancer le projet
 npx expo start
 
@@ -62,8 +58,8 @@ java -jar bundletool-all-1.18.1.jar build-apks \
   --mode=universal \
   --ks=my-release-key.jks \
   --ks-key-alias=my-key-alias \
-  --ks-pass=pass:TON_MOT_DE_PASSE \
-  --key-pass=pass:TON_MOT_DE_PASSE
+  --ks-pass=pass:informaticien12@ \
+  --key-pass=pass:informaticien12
 
 
 Puis extraire l’APK :
